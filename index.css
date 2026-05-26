@@ -15,8 +15,6 @@ body {
 }
 
 #grid {
-  /* margin: 0 auto; */
-  /* width: 375px; */
   padding: 32px 16px 40px;
 }
 
@@ -226,7 +224,6 @@ body {
   .shedule {
     align-items: center;
     grid-column: 1/3;
-    /* grid-area: shedule; */
 
     img {
       width: 357px;
@@ -238,7 +235,6 @@ body {
   }
 
   .grow-followers {
-    /* grid-area: grow-followers; */
     grid-column: 1/3;
     flex-direction: row;
     justify-content: center;
@@ -246,7 +242,6 @@ body {
   }
 
   .content-56 {
-    /* grid-area: content-56; */
     grid-column: 1/3;
     flex-direction: row;
     justify-content: space-between;
@@ -266,7 +261,6 @@ body {
 
   .create {
     grid-row: 1/3;
-    /* height: 415px; */
   }
 
   .social-media {
