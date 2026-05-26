@@ -1,0 +1,75 @@
+:root {
+  .text-preset-1-mobile {
+    font-size: 2.875rem; /* 46px */
+    line-height: 91.3%;
+    letter-spacing: -0.0625rem; /* -1px */
+    font-weight: 500;
+  }
+
+  .text-preset-2-mobile {
+    font-size: 2rem; /* 32px */
+    line-height: 87.5%;
+    letter-spacing: -0.12rem; /* -1.92px */
+    font-weight: 500;
+  }
+
+  .text-preset-3-mobile {
+    font-size: 1.625rem; /* 26px */
+    line-height: 92.31%;
+    letter-spacing: -0.0975rem; /* -1.56px */
+    font-weight: 500;
+  }
+
+  .text-preset-4 {
+    font-size: 1.125rem; /* 18px */
+    line-height: 111%;
+    letter-spacing: 0px;
+    font-weight: 400;
+  }
+
+  @media (min-width: 768px) {
+    .text-preset-1-tablet {
+      font-size: 3.375rem; /* 54px */
+      line-height: 88.88%;
+      letter-spacing: -0.135rem; /* -2.16px */
+      font-weight: 500;
+    }
+
+    .text-preset-2-tablet {
+      font-size: 2.25rem; /* 36px */
+      line-height: 83.33%;
+      letter-spacing: -0.135rem; /* -2.16px */
+      font-weight: 500;
+    }
+
+    .text-preset-3-tablet {
+      font-size: 1.75rem; /* 28px */
+      line-height: 92.86%;
+      letter-spacing: -0.105rem; /* -1.68px */
+      font-weight: 500;
+    }
+  }
+
+  @media (min-width: 1440px) {
+    .text-preset-1 {
+      font-size: 3.875rem; /* 62px */
+      line-height: 93.5%;
+      letter-spacing: -0.1875rem; /* -3px */
+      font-weight: 500;
+    }
+
+    .text-preset-2 {
+      font-size: 2.5rem; /* 40px */
+      line-height: 90%;
+      letter-spacing: -0.125rem; /* -2px */
+      font-weight: 500;
+    }
+
+    .text-preset-3 {
+      font-size: 2rem; /* 32px */
+      line-height: 87.5%;
+      letter-spacing: -0.0975rem; /* -1.56px */
+      font-weight: 500;
+    }
+  }
+}
